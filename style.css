@@ -1,0 +1,19 @@
+/* h1 { 
+    color: teal;
+    background-color: #FFBF00;
+    height: 90px;
+    width: 75%;
+    text-align: center;
+    border: 2px solid yellow;
+    border-radius: 10px;
+    margin: 10px auto;
+}*/
+.container{
+    border: 4px solid cyan;
+    border-radius: 20px;
+    padding: 1px;
+    margin: 10px;
+    width: 30%;
+    /* float: left; */
+    display: inline-block;
+}
